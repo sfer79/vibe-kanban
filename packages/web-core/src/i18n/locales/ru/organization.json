@@ -1,0 +1,77 @@
+{
+  "createDialog": {
+    "title": "Создать организацию",
+    "description": "Создайте новую организацию для совместной работы с командой.",
+    "nameLabel": "Название организации",
+    "namePlaceholder": "например, Acme Corporation",
+    "slugLabel": "Slug",
+    "slugPlaceholder": "например, acme-corporation",
+    "slugHelper": "Используется в URL. Только строчные буквы, цифры и дефисы.",
+    "creating": "Создание...",
+    "createButton": "Создать организацию"
+  },
+  "inviteDialog": {
+    "title": "Пригласить участника",
+    "description": "Отправьте приглашение присоединиться к организации.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "colleague@example.com",
+    "roleLabel": "Роль",
+    "rolePlaceholder": "Выберите роль",
+    "roleHelper": "Администраторы могут управлять участниками и настройками организации.",
+    "sending": "Отправка...",
+    "sendButton": "Отправить приглашение"
+  },
+  "roles": {
+    "member": "Участник",
+    "admin": "Администратор"
+  },
+  "memberList": {
+    "title": "Участники",
+    "description": "Управляйте участниками и их ролями в {{orgName}}",
+    "inviteButton": "Пригласить участника",
+    "loading": "Загрузка участников...",
+    "none": "Участники не найдены",
+    "you": "Вы"
+  },
+  "invitationList": {
+    "title": "Ожидающие приглашения",
+    "description": "Просмотр ожидающих приглашений для {{orgName}}",
+    "loading": "Загрузка приглашений...",
+    "invited": "Приглашён {{date}}",
+    "pending": "Ожидает"
+  },
+  "settings": {
+    "title": "Настройки организации",
+    "description": "Управляйте участниками и правами доступа",
+    "selectLabel": "Выберите организацию",
+    "selectPlaceholder": "Выберите организацию",
+    "selectHelper": "Выберите организацию для просмотра и управления её участниками",
+    "noOrganizations": "Нет доступных организаций",
+    "loadingOrganizations": "Загрузка организаций...",
+    "loadError": "Не удалось загрузить организации",
+    "dangerZone": "Опасная зона",
+    "dangerZoneDescription": "Необратимые и разрушительные действия",
+    "deleteOrganization": "Удалить организацию",
+    "deleteOrganizationDescription": "Безвозвратно удалить эту организацию и все её данные",
+    "confirmDelete": "Точно удалить {{orgName}}? Это действие нельзя отменить.",
+    "deleteSuccess": "Организация успешно удалена",
+    "deleteError": "Не удалось удалить организацию"
+  },
+  "loginRequired": {
+    "title": "Требуется вход",
+    "description": "Для управления настройками организации нужно войти в систему.",
+    "action": "Войти"
+  },
+  "confirmRemoveMember": "Точно удалить этого участника из организации?",
+  "billing": {
+    "title": "Биллинг и подписка",
+    "description": "Управляйте подпиской и настройками биллинга вашей организации",
+    "manageButton": "Управление биллингом",
+    "openInBrowser": "Откроется в новой вкладке"
+  },
+  "personalOrg": {
+    "cannotInvite": "В персональную организацию нельзя добавлять других участников.",
+    "createOrgPrompt": "Создайте организацию для совместной работы.",
+    "createOrgButton": "Создать организацию"
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "dropzone": {
+    "dropImagesHere": "Перетащите изображения сюда",
+    "supportedFormats": "Поддерживаются PNG, JPG, GIF, WebP, SVG"
+  },
+  "gitPanel": {
+    "advanced": {
+      "placeholder": "например, acme Corp"
+    }
+  },
+  "loading": "Загрузка задач...",
+  "actions": {
+    "addTask": "Добавить задачу"
+  },
+  "rebase": {
+    "common": {
+      "action": "Ребейз",
+      "inProgress": "Ребейз..."
+    },
+    "dialog": {
+      "title": "Ребейз попытки",
+      "description": "Выберите новую базовую ветку для ребейза этой рабочей области.",
+      "upstreamLabel": "Upstream-ветка",
+      "upstreamPlaceholder": "Выберите upstream-ветку",
+      "targetLabel": "Целевая ветка",
+      "targetPlaceholder": "Выберите целевую ветку",
+      "advanced": "Дополнительно"
+    }
+  },
+  "branches": {
+    "changeTarget": {
+      "dialog": {
+        "title": "Сменить целевую ветку",
+        "description": "Выберите новую целевую ветку для рабочей области.",
+        "placeholder": "Выберите целевую ветку",
+        "action": "Сменить ветку",
+        "inProgress": "Меняется..."
+      }
+    }
+  },
+  "repos": {
+    "selector": {
+      "placeholder": "Выберите репозиторий",
+      "empty": "Доступных репозиториев нет"
+    }
+  },
+  "preview": {
+    "noServer": {
+      "title": "Dev-сервер не запущен",
+      "setupTitle": "Чтобы пользоваться превью, нужно настроить скрипт dev-сервера",
+      "setupPrompt": "Чтобы получить живой просмотр и click-to-edit, добавьте скрипт dev-сервера в этот проект.",
+      "editDevScript": "Изменить скрипт dev-сервера",
+      "learnMore": "Подробнее о тестировании приложений"
+    },
+    "logs": {
+      "label": "Логи",
+      "viewFull": "Открыть полные логи"
+    },
+    "toolbar": {
+      "refresh": "Обновить превью",
+      "copyUrl": "Копировать URL",
+      "openInTab": "Открыть в новой вкладке",
+      "stopDevServer": "Остановить dev-сервер",
+      "resetUrl": "Сбросить к найденному URL",
+      "clearUrlOverride": "Очистить переопределение URL",
+      "desktopView": "Десктоп",
+      "mobileView": "Мобильный (390x844)",
+      "responsiveView": "Адаптивный (с изменением размера)",
+      "startDevServer": "Запустить dev-сервер",
+      "submitUrl": "Применить URL",
+      "toggleDevTools": "Переключить DevTools"
+    },
+    "loading": {
+      "startingServer": "Запуск dev-сервера...",
+      "waitingForServer": "Ожидание сервера...",
+      "loadingPreview": "Загрузка превью...",
+      "manualUrlHint": "URL пока не определён. Можно ввести URL вручную в панели сверху."
+    },
+    "browser": {
+      "title": "Превью dev-сервера",
+      "devServerFallback": "Dev-сервер"
+    }
+  },
+  "diff": {
+    "filesChanged_one": "{{count}} файл изменён",
+    "filesChanged_other": "Файлов изменено: {{count}}"
+  },
+  "processes": {
+    "noLogsAvailable": "Логи недоступны",
+    "selectAttempt": "Выберите попытку, чтобы увидеть процессы выполнения.",
+    "errorLoadingUpdates": "Не удалось загрузить live-обновления процессов.",
+    "reconnecting": "Переподключение...",
+    "loading": "Загрузка процессов выполнения...",
+    "noProcesses": "Для этой попытки процессов выполнения нет.",
+    "processId": "ID процесса: {{id}}",
+    "deleted": "Удалён",
+    "deletedTooltip": "Удалён при восстановлении: timeline был восстановлен на чекпойнт, а более поздние выполнения убраны",
+    "agent": "Агент:",
+    "exit": "Exit: {{code}}",
+    "started": "Запущен: {{date}}",
+    "completed": "Завершён: {{date}}",
+    "detailsTitle": "Детали процесса",
+    "backToList": "К списку",
+    "loadingDetails": "Загрузка деталей процесса...",
+    "errorLoadingDetails": "Не удалось загрузить детали процесса. Попробуйте ещё раз.",
+    "copyLogs": "Копировать логи",
+    "logsCopied": "Скопировано!"
+  },
+  "followUp": {
+    "queuedMessage": "Сообщение в очереди — будет отправлено по завершении текущего запуска"
+  },
+  "todoPopup": {
+    "title": "Задачи",
+    "progress": "{{completed}}/{{total}} выполнено",
+    "noTasks": "Задач нет"
+  },
+  "conversation": {
+    "executors": "Исполнители",
+    "saveAsDefault": "Сохранить по умолчанию",
+    "you": "Вы",
+    "thinking": "Думает",
+    "todo": "Todo",
+    "todos": "Todos",
+    "completed": "выполнено",
+    "incomplete": "не завершено",
+    "pending": "в ожидании",
+    "inProgress": "в работе",
+    "skipped": "пропущено",
+    "error": "Ошибка",
+    "retry": "Повторить",
+    "showMore": "Показать больше",
+    "showLess": "Показать меньше",
+    "actions": {
+      "cancel": "Отмена",
+      "submitFeedback": "Отправить фидбек",
+      "stop": "Стоп",
+      "stopping": "Останавливается",
+      "loading": "Загрузка",
+      "send": "Отправить",
+      "sending": "Отправка",
+      "queue": "В очередь",
+      "cancelQueue": "Отменить очередь",
+      "requestChanges": "Запросить изменения",
+      "approve": "Одобрить",
+      "clearReviewComments": "Очистить комментарии ревью",
+      "edit": "Изменить сообщение",
+      "scrollToPreviousMessage": "К предыдущему сообщению",
+      "reset": "Сбросить",
+      "resetTooltip": "Сбросить к этой точке"
+    },
+    "approval": {
+      "conflictWarning": "Файлы с конфликтами требуют ручного разрешения",
+      "conflicts_one": "{{count}} конфликт",
+      "conflicts_other": "Конфликтов: {{count}}"
+    },
+    "sessions": {
+      "newSession": "Новая сессия",
+      "latest": "Последняя",
+      "previous": "Предыдущие",
+      "label": "Сессии",
+      "noPreviousSessions": "Предыдущих сессий нет",
+      "rename": "Переименовать",
+      "renameTitle": "Переименовать сессию",
+      "renameDescription": "Введите новое имя для сессии.",
+      "renamePlaceholder": "Введите имя сессии",
+      "renaming": "Переименование..."
+    },
+    "reviewComments": {
+      "count_one": "Будет включён {{count}} комментарий ревью",
+      "count_other": "Будут включены комментарии ревью: {{count}}"
+    },
+    "workspace": {
+      "create": "Создать",
+      "creating": "Создание..."
+    },
+    "fileEntry": {
+      "created": "Создан",
+      "modified": "Изменён",
+      "deleted": "Удалён",
+      "renamed": "Переименован"
+    },
+    "script": {
+      "running": "Выполняется...",
+      "exitCode": "Exit code: {{code}}",
+      "completedSuccessfully": "Завершено успешно",
+      "clickToViewLogs": "Кликните, чтобы посмотреть логи"
+    },
+    "scriptPlaceholder": {
+      "setupTitle": "Setup-скрипт",
+      "setupDescription": "Setup-скрипт не настроен. Setup-скрипты выполняются перед запуском кодинг-агента.",
+      "cleanupTitle": "Cleanup-скрипт",
+      "cleanupDescription": "Cleanup-скрипт не настроен. Cleanup-скрипты выполняются после завершения работы кодинг-агента.",
+      "configure": "Настроить"
+    },
+    "updatedTodos": "Обновлены todos",
+    "viewInChangesPanel": "Открыть в панели изменений",
+    "unableToRenderDiff": "Не удалось отрендерить дифф."
+  },
+  "attempt": {
+    "actions": {
+      "startDevServer": "Запустить dev-сервер"
+    }
+  },
+  "git": {
+    "labels": {
+      "taskBranch": "Ветка задачи"
+    },
+    "branch": {
+      "current": "текущая"
+    },
+    "forcePushDialog": {
+      "title": "Требуется force push",
+      "description": "Удалённая ветка{{branchLabel}} разошлась с локальной. Обычный push отклонён.",
+      "warning": "Force push перезапишет удалённые изменения вашими локальными. Это действие нельзя отменить.",
+      "note": "Продолжайте, только если точно хотите заменить историю удалённой ветки.",
+      "error": "Не удалось выполнить force push"
+    },
+    "status": {
+      "commits_one": "коммит",
+      "commits_other": "коммитов",
+      "conflicts": "Конфликты",
+      "upToDate": "Актуально",
+      "ahead": "впереди",
+      "behind": "позади"
+    },
+    "states": {
+      "merged": "Смержено!",
+      "merging": "Мержим...",
+      "merge": "Смержить",
+      "rebasing": "Ребейз...",
+      "rebase": "Ребейз",
+      "pushed": "Запушено!",
+      "pushing": "Пушим...",
+      "push": "Push",
+      "pushFailed": "Ошибка",
+      "forcePush": "Force push",
+      "forcePushing": "Force push...",
+      "creating": "Создание...",
+      "createPr": "Создать PR"
+    },
+    "errors": {
+      "changeTargetBranch": "Не удалось сменить целевую ветку",
+      "pushChanges": "Не удалось запушить изменения",
+      "mergeChanges": "Не удалось смержить изменения",
+      "rebaseBranch": "Не удалось ребейзить ветку",
+      "branchStatusUnavailable": "Статус ветки недоступен. Целевую ветку всё равно можно сменить."
+    },
+    "pr": {
+      "open": "Открыть PR #{{number}}",
+      "number": "PR #{{number}}",
+      "merged": "Смержен PR #{{prNumber}}"
+    },
+    "actions": {
+      "title": "Git-действия",
+      "changeTarget": "Сменить цель",
+      "prMerged": "PR #{{number}} уже смержен",
+      "loginRequired": {
+        "title": "Войдите для git-действий",
+        "description": "Войдите в Vibe Kanban, чтобы пушить ветки, мержить изменения или открывать pull request для этой задачи.",
+        "action": "Войти"
+      }
+    },
+    "mergeDialog": {
+      "title": "Смержить изменения",
+      "description": "Ваши изменения будут смержены в целевую ветку. Продолжить?"
+    },
+    "createRepo": {
+      "dialog": {
+        "title": "Создать репозиторий",
+        "description": "Инициализировать новый git-репозиторий"
+      },
+      "form": {
+        "nameLabel": "Имя",
+        "namePlaceholder": "my-project",
+        "locationLabel": "Расположение",
+        "locationPlaceholder": "Текущая папка"
+      },
+      "browseDialog": {
+        "title": "Выберите родительскую папку",
+        "description": "Где создать новый репозиторий"
+      },
+      "errors": {
+        "nameRequired": "Имя репозитория обязательно",
+        "createFailed": "Не удалось создать репозиторий"
+      },
+      "buttons": {
+        "createRepository": "Создать репозиторий"
+      },
+      "states": {
+        "creating": "Создание..."
+      }
+    }
+  },
+  "repoBranchSelector": {
+    "label": "Базовая ветка"
+  },
+  "viewProcessesDialog": {
+    "title": "Процессы выполнения"
+  },
+  "editBranchName": {
+    "dialog": {
+      "title": "Изменить имя ветки",
+      "description": "Введите новое имя ветки. Нельзя переименовать, если открыт PR.",
+      "branchNameLabel": "Имя ветки",
+      "placeholder": "например, feature/my-branch",
+      "renaming": "Переименование...",
+      "action": "Переименовать ветку"
+    }
+  },
+  "startReviewDialog": {
+    "title": "Запустить ревью",
+    "description": "Попросите кодинг-агента провести ревью изменений и дать обратную связь.",
+    "additionalInstructions": "Дополнительные инструкции (необязательно)",
+    "reviewComments": "Комментарии ревью ({{count}})",
+    "includeGitContext": "Включить git-контекст",
+    "includeGitContextDescription": "Подскажет агенту, как посмотреть все изменения в этой ветке",
+    "newSession": "Новая сессия",
+    "sessionName": "Ревью"
+  },
+  "actionsMenu": {
+    "startReview": "Запустить ревью",
+    "startingReview": "Запуск ревью..."
+  },
+  "resolveConflicts": {
+    "dialog": {
+      "title": "Разрешить конфликты",
+      "description": "Обнаружены конфликты. Выберите, как агент должен их разрешить.",
+      "newSession": "Запустить новую сессию",
+      "resolve": "Разрешить конфликты",
+      "resolving": "Запуск...",
+      "filesWithConflicts_one": "В {{count}} файле есть конфликты",
+      "filesWithConflicts_other": "Файлов с конфликтами: {{count}}",
+      "andMore": "...и ещё {{count}}",
+      "sessionName": "Разрешить конфликты"
+    }
+  },
+  "rebaseInProgress": {
+    "dialog": {
+      "title": "Ребейз в процессе",
+      "description": "Ребейз на {{targetBranch}} в процессе, конфликтов нет. Выберите, как продолжить.",
+      "hint": "Можно продолжить ребейз и завершить его или прервать и вернуться к предыдущему состоянию.",
+      "continue": "Продолжить ребейз",
+      "continuing": "Продолжается...",
+      "abort": "Прервать ребейз",
+      "aborting": "Прерывание...",
+      "continueError": "Не удалось продолжить ребейз. Возможно, есть неразрешённые конфликты.",
+      "abortError": "Не удалось прервать ребейз. Попробуйте ещё раз."
+    }
+  },
+  "createPrDialog": {
+    "title": "Создать pull request",
+    "description": "Создайте pull request для этой рабочей области.",
+    "titleLabel": "Заголовок",
+    "titlePlaceholder": "Введите заголовок PR",
+    "descriptionLabel": "Описание (необязательно)",
+    "descriptionPlaceholder": "Введите описание PR",
+    "baseBranchLabel": "Базовая ветка",
+    "loadingBranches": "Загрузка веток...",
+    "selectBaseBranch": "Выберите базовую ветку",
+    "draftLabel": "Создать как черновик",
+    "autoGenerateLabel": "Автоматически сгенерировать описание PR с помощью ИИ",
+    "creating": "Создание...",
+    "createButton": "Создать PR",
+    "errors": {
+      "failedToCreate": "Не удалось создать PR",
+      "gitCliNotLoggedIn": "Git не аутентифицирован. Выполните «gh auth login» (или настройте credentials) и попробуйте снова.",
+      "gitCliNotInstalled": "Git CLI не установлен. Установите Git, чтобы создать PR.",
+      "targetBranchNotFound": "Целевая ветка «{{branch}}» не существует на remote. Создайте её, прежде чем открывать pull request."
+    }
+  },
+  "prComments": {
+    "dialog": {
+      "title": "Выберите комментарии PR",
+      "noComments": "Комментариев в этом PR нет",
+      "selectAll": "Выбрать все",
+      "deselectAll": "Снять выбор",
+      "add": "Добавить",
+      "selectedCount": "{{selected}} из {{total}} выбрано"
+    },
+    "card": {
+      "review": "Ревью",
+      "tooltip": "Клик — посмотреть, двойной клик — изменить"
+    }
+  },
+  "taskFormDialog": {
+    "createTitle": "Создать новую задачу",
+    "editTitle": "Изменить задачу",
+    "titlePlaceholder": "Заголовок задачи...",
+    "descriptionPlaceholder": "Добавьте подробности (необязательно). @ — поиск файлов.",
+    "statusLabel": "Статус",
+    "statusOptions": {
+      "todo": "К выполнению",
+      "inprogress": "В работе",
+      "inreview": "На ревью",
+      "done": "Готово",
+      "cancelled": "Отменено"
+    },
+    "startLabel": "Старт",
+    "attachFile": "Прикрепить файл",
+    "dropImagesHere": "Перетащите изображения сюда",
+    "updating": "Обновление...",
+    "updateTask": "Обновить задачу",
+    "starting": "Запуск...",
+    "creating": "Создание...",
+    "create": "Создать",
+    "discardDialog": {
+      "title": "Отбросить несохранённые изменения?",
+      "description": "Есть несохранённые изменения. Отбросить их?",
+      "continueEditing": "Продолжить редактирование",
+      "discardChanges": "Отбросить изменения"
+    }
+  },
+  "restoreLogsDialog": {
+    "title": "Подтвердите повтор",
+    "titleReset": "Подтвердите сброс",
+    "historyChange": {
+      "title": "Изменение истории",
+      "willDelete": "Удалится этот процесс",
+      "willDeleteProcesses_one": "Удалится {{count}} процесс",
+      "willDeleteProcesses_other": "Удалится процессов: {{count}}",
+      "andLaterProcesses_one": "и {{count}} более поздний процесс",
+      "andLaterProcesses_other": "и более поздних процессов: {{count}}",
+      "fromHistory": "из истории.",
+      "codingAgentRuns_one": "{{count}} запуск кодинг-агента",
+      "codingAgentRuns_other": "Запусков кодинг-агента: {{count}}",
+      "scriptProcesses_one": "{{count}} скриптовый процесс",
+      "scriptProcesses_other": "Скриптовых процессов: {{count}}",
+      "setupCleanupBreakdown": "({{setup}} setup, {{cleanup}} cleanup)",
+      "permanentWarning": "Это безвозвратно меняет историю и не может быть отменено."
+    },
+    "uncommittedChanges": {
+      "title": "Обнаружены незакоммиченные изменения",
+      "description_one": "У вас {{count}} незакоммиченное изменение",
+      "description_other": "Незакоммиченных изменений: {{count}}",
+      "andUntracked_one": " и {{count}} неотслеживаемый файл",
+      "andUntracked_other": " и неотслеживаемых файлов: {{count}}",
+      "acknowledgeLabel": "Я понимаю, что эти изменения могут быть затронуты"
+    },
+    "resetWorktree": {
+      "title": "Сбросить worktree",
+      "enabled": "Включено",
+      "disabled": "Выключено",
+      "disabledUncommitted": "Выключено (есть незакоммиченные изменения)",
+      "restoreDescription": "Worktree будет восстановлен к этому коммиту.",
+      "discardChanges_one": "Отбросить {{count}} незакоммиченное изменение.",
+      "discardChanges_other": "Отбросить незакоммиченных изменений: {{count}}.",
+      "untrackedPresent_one": "Неотслеживаемых файлов: {{count}} (сброс их не затронет).",
+      "untrackedPresent_other": "Неотслеживаемых файлов: {{count}} (сброс их не затронет).",
+      "forceReset": "Force reset (отбросить незакоммиченные изменения)",
+      "uncommittedWillDiscard": "Незакоммиченные изменения будут отброшены.",
+      "uncommittedPresentHint": "Есть незакоммиченные изменения. Включите Force reset или закоммитьте/застэшьте, чтобы продолжить."
+    },
+    "buttons": {
+      "retry": "Повторить",
+      "reset": "Сбросить"
+    }
+  },
+  "scriptFixer": {
+    "setupScriptTitle": "Починить setup-скрипт",
+    "cleanupScriptTitle": "Починить cleanup-скрипт",
+    "archiveScriptTitle": "Починить archive-скрипт",
+    "devServerTitle": "Починить скрипт dev-сервера",
+    "scriptLabel": "Скрипт (изменить)",
+    "logsLabel": "Логи последнего выполнения",
+    "saveButton": "Сохранить",
+    "saveAndTestButton": "Сохранить и проверить",
+    "noLogs": "Логи выполнения недоступны",
+    "selectRepo": "Репозиторий",
+    "fixScript": "Починить скрипт",
+    "statusRunning": "Выполняется...",
+    "statusSuccess": "Завершено успешно",
+    "statusFailed": "Завершено с exit code {{exitCode}}",
+    "statusKilled": "Процесс был убит"
+  },
+  "shareDialog": {
+    "loginRequired": {
+      "title": "Требуется вход",
+      "description": "Войдите, чтобы воспользоваться этой функцией.",
+      "action": "Войти"
+    }
+  },
+  "createWorkspaceFromPr": {
+    "title": "Создать рабочую область из PR",
+    "description": "Выберите открытый pull request, чтобы создать рабочую область. Задача будет создана автоматически с заголовком PR.",
+    "repositoryLabel": "Репозиторий",
+    "remoteLabel": "Remote",
+    "pullRequestLabel": "Pull request",
+    "loadingRepositories": "Загрузка репозиториев...",
+    "loadingRemotes": "Загрузка remotes...",
+    "noRepositoriesFound": "Репозиториев не найдено",
+    "loadingPullRequests": "Загрузка pull requests...",
+    "selectRepositoryFirst": "Сначала выберите репозиторий",
+    "noPullRequestsFound": "Открытых pull requests нет",
+    "runSetupScript": "Запустить setup-скрипт",
+    "creating": "Создание...",
+    "createWorkspace": "Создать рабочую область",
+    "selectRepository": "Выберите репозиторий",
+    "selectRemote": "Выберите remote",
+    "selectPullRequest": "Выберите pull request",
+    "searchPrsPlaceholder": "Поиск PR по номеру или заголовку...",
+    "noMatchingPrs": "Подходящих pull requests нет",
+    "default": "по умолчанию",
+    "openPrInBrowser": "Открыть PR в браузере",
+    "errors": {
+      "cliNotInstalled": "{{provider}} CLI не установлен",
+      "unsupportedProvider": "Git-провайдер не поддерживается",
+      "failedToLoadPrs": "Не удалось загрузить pull requests",
+      "prNotFound": "Pull request не найден",
+      "failedToCreateWorkspace": "Не удалось создать рабочую область"
+    }
+  },
+  "linkPrToIssue": {
+    "title": "Привязать pull request",
+    "description": "Привяжите существующий pull request к этой задаче.",
+    "urlTab": "По URL",
+    "browseTab": "Обзор",
+    "urlLabel": "URL pull request",
+    "urlPlaceholder": "https://github.com/owner/repo/pull/123",
+    "repositoryLabel": "Репозиторий",
+    "remoteLabel": "Remote",
+    "pullRequestLabel": "Pull request",
+    "loadingPrInfo": "Загрузка инфо PR...",
+    "invalidUrl": "Не удалось получить инфо PR по этому URL",
+    "baseBranch": "База:",
+    "linkPr": "Привязать PR",
+    "linking": "Привязывается...",
+    "status": {
+      "open": "Открыт",
+      "merged": "Смержен",
+      "closed": "Закрыт",
+      "unknown": "Неизвестно"
+    },
+    "errors": {
+      "failed": "Не удалось привязать PR. Попробуйте ещё раз."
+    }
+  }
+}

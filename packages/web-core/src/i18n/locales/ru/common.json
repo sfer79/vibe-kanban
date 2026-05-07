@@ -1,0 +1,555 @@
+{
+  "editorNames": {
+    "custom": "Пользовательский"
+  },
+  "buttons": {
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "send": "Отправить",
+    "delete": "Удалить",
+    "edit": "Изменить",
+    "create": "Создать",
+    "continue": "Продолжить",
+    "reset": "Сбросить",
+    "manage": "Управление",
+    "connect": "Подключить",
+    "disconnect": "Отключить",
+    "close": "Закрыть",
+    "replay": "Повторить",
+    "discard": "Отменить",
+    "addItem": "Добавить элемент",
+    "reply": "Ответить",
+    "retry": "Повторить",
+    "add": "Добавить"
+  },
+  "form": {
+    "notSpecified": "Не указано",
+    "selectOption": "Выберите вариант..."
+  },
+  "states": {
+    "loading": "Загрузка..."
+  },
+  "ok": "OK",
+  "error": "Ошибка",
+  "errors": {
+    "generic": "Произошла непредвиденная ошибка"
+  },
+  "language": {
+    "browserDefault": "Язык браузера"
+  },
+  "conversation": {
+    "plan": "План",
+    "output": "Вывод",
+    "deniedByUser": "{{toolName}} отклонён пользователем",
+    "tool": "Инструмент",
+    "thinking": "Думаю",
+    "toolSummary": {
+      "read": "Прочитан {{path}}",
+      "searched": "Поиск по «{{query}}»",
+      "fetched": "Загружен {{url}}",
+      "ranCommand": "Выполнена команда",
+      "createdTask": "Создана задача: {{description}}",
+      "todoOperation": "{{operation}} todos"
+    },
+    "subagent": {
+      "defaultType": "Подагент"
+    },
+    "loadingEarlierMessages": "Загружаются предыдущие сообщения"
+  },
+  "folderPicker": {
+    "legend": "Кликайте по папкам для навигации • Кнопками действий выбирайте",
+    "manualPathLabel": "Введите путь вручную:",
+    "go": "Перейти",
+    "searchLabel": "Поиск в текущей папке:",
+    "selectCurrent": "Выбрать текущую",
+    "gitRepo": "git-репозиторий",
+    "selectPath": "Выбрать путь"
+  },
+  "branchSelector": {
+    "placeholder": "Выберите ветку",
+    "searchPlaceholder": "Поиск веток...",
+    "empty": "Ветки не найдены",
+    "badges": {
+      "current": "текущая",
+      "remote": "удалённая"
+    },
+    "currentDisabled": "Нельзя выбрать текущую ветку"
+  },
+  "orgSwitcher": {
+    "organizations": "Организации",
+    "orgSettings": "Настройки организации"
+  },
+  "personal": "Личное",
+  "signIn": "Войти",
+  "signOut": "Выйти",
+  "oauth": {
+    "title": "Вход в Vibe Kanban",
+    "description": "Войдите, чтобы вступать в организации и делиться задачами с командой",
+    "continueWithGitHub": "Продолжить через GitHub",
+    "continueWithGoogle": "Продолжить через Google",
+    "waitingTitle": "Завершите аутентификацию",
+    "waitingDescription": "Открыто всплывающее окно для аутентификации",
+    "waitingForAuth": "Ожидание аутентификации...",
+    "popupInstructions": "Если окно не открылось, проверьте настройки блокировщика всплывающих окон.",
+    "back": "Назад",
+    "successTitle": "Вход выполнен!",
+    "welcomeBack": "С возвращением, {{name}}",
+    "errorTitle": "Ошибка аутентификации",
+    "errorDescription": "Не удалось войти в аккаунт",
+    "tryAgain": "Попробовать снова"
+  },
+  "onboardingSignIn": {
+    "subtitle": "Войдите, чтобы продолжить",
+    "signedInAs": "Вы вошли как {{name}}.",
+    "moreOptions": "Другие варианты",
+    "featureHeader": "Возможность",
+    "signedInHeader": "С входом",
+    "skipSignInHeader": "Без входа",
+    "yes": "Да",
+    "no": "Нет"
+  },
+  "toolbar": {
+    "sortBy": "Сортировка",
+    "groupBy": "Группировка"
+  },
+  "sorting": {
+    "ascending": "По возрастанию",
+    "descending": "По убыванию"
+  },
+  "grouping": {
+    "date": "Дата",
+    "assignee": "Исполнитель",
+    "label": "Метка"
+  },
+  "workspaces": {
+    "title": "Рабочие области",
+    "searchPlaceholder": "Поиск...",
+    "active": "Активные",
+    "archived": "Архивные",
+    "loading": "Загрузка...",
+    "notFound": "Рабочая область не найдена",
+    "selectToStart": "Выберите рабочую область, чтобы начать",
+    "draft": "Черновик",
+    "viewArchive": "Открыть архив",
+    "backToActive": "К активным",
+    "noArchived": "Нет архивных рабочих областей",
+    "noWorkspaces": "Рабочих областей нет",
+    "newWorkspace": "Новая рабочая область",
+    "needsAttention": "Требует внимания",
+    "idle": "Простаивает",
+    "running": "Выполняется",
+    "pin": "Закрепить",
+    "unpin": "Открепить",
+    "archive": "Архивировать",
+    "more": "Ещё действия",
+    "rename": {
+      "title": "Переименовать рабочую область",
+      "description": "Введите новое имя для этой рабочей области.",
+      "nameLabel": "Имя",
+      "placeholder": "Введите имя рабочей области",
+      "action": "Переименовать",
+      "renaming": "Переименование..."
+    },
+    "unlinkFromIssue": "Отвязать от задачи",
+    "deleteWorkspace": "Удалить рабочую область",
+    "unlink": "Отвязать",
+    "delete": "Удалить",
+    "unlinkConfirmMessage": "Точно отвязать рабочую область от задачи? Сама рабочая область сохранится, но больше не будет связана с этой задачей.",
+    "deleteConfirmMessage": "Точно удалить рабочую область? Связь с задачей будет разорвана, локальная рабочая область удалена. Это действие нельзя отменить.",
+    "unlinkError": "Не удалось отвязать рабочую область",
+    "deleteError": "Не удалось удалить рабочую область",
+    "linkError": "Не удалось привязать рабочую область",
+    "filesChanged": "{{count}} файлов",
+    "deleteDialog": {
+      "title": "Удалить рабочую область",
+      "description": "Точно удалить рабочую область? Это действие нельзя отменить.",
+      "deleteBranchLabel": "Удалить ветку",
+      "cannotDeleteOpenPr": "Нельзя удалить ветку, пока открыт PR",
+      "unlinkFromIssueLabel": "Также отвязать от задачи"
+    }
+  },
+  "fileTree": {
+    "searchPlaceholder": "Поиск файлов...",
+    "noResults": "Совпадений нет",
+    "title": "Файлы",
+    "showGitHubComments": "Показать комментарии GitHub",
+    "hideGitHubComments": "Скрыть комментарии GitHub",
+    "prevGitHubComment": "Предыдущий файл с комментариями",
+    "nextGitHubComment": "Следующий файл с комментариями"
+  },
+  "sections": {
+    "changes": "Изменения",
+    "repositories": "Репозитории",
+    "addRepositories": "Добавить репозитории",
+    "project": "Проект",
+    "processes": "Процессы",
+    "devServer": "Dev-сервер",
+    "advanced": "Дополнительно",
+    "workingBranch": "Рабочая ветка",
+    "recent": "Недавние",
+    "other": "Другое",
+    "devServerPreview": "Превью dev-сервера",
+    "terminal": "Терминал",
+    "notes": "Заметки"
+  },
+  "notes": {
+    "placeholder": "Добавьте заметки об этой рабочей области...",
+    "selectWorkspace": "Выберите рабочую область, чтобы увидеть заметки"
+  },
+  "actions": {
+    "copyPath": "Копировать путь",
+    "cancel": "Отмена",
+    "saveChanges": "Сохранить изменения",
+    "copied": "Скопировано",
+    "collapse": "Свернуть"
+  },
+  "comments": {
+    "addReviewComment": "Добавить комментарий ревью",
+    "addPlaceholder": "Добавить комментарий...",
+    "editPlaceholder": "Редактировать комментарий...",
+    "copyToReview": "Скопировать в ревью"
+  },
+  "confirm": {
+    "defaultConfirm": "Подтвердить",
+    "defaultCancel": "Отмена"
+  },
+  "dialogs": {
+    "selectGitRepository": "Выбрать git-репозиторий",
+    "chooseExistingRepo": "Выберите существующий репозиторий из файловой системы"
+  },
+  "empty": {
+    "noChanges": "Нет изменений для отображения"
+  },
+  "commandBar": {
+    "noResults": "Ничего не найдено.",
+    "back": "Назад",
+    "defaultPlaceholder": "Введите команду или поиск...",
+    "selectBranch": "Выбрать ветку",
+    "selectBranchFor": "Выберите ветку для {{repoName}}"
+  },
+  "workspacesGuide": {
+    "welcome": {
+      "title": "Добро пожаловать",
+      "content": "Добро пожаловать на страницу рабочих областей. Это единое представление всех ваших проектов и самый быстрый способ ревьюить работу агентов. Делитесь обратной связью через иконку в навбаре."
+    },
+    "commandBar": {
+      "title": "Командная панель",
+      "content": "Командная панель — центральный хаб навигации. Откройте её через CMD+K, чтобы искать и запускать любые действия рабочей области."
+    },
+    "contextBar": {
+      "title": "Контекстная панель",
+      "content": "Контекстная панель быстро переключает панели. Перетащите туда, где удобнее."
+    },
+    "sidebar": {
+      "title": "Боковая панель рабочих областей",
+      "content": "Видите состояние всех рабочих областей сразу. Уведомления показывают, что требует внимания. Архивируйте смерженные, чтобы боковая панель оставалась чистой."
+    },
+    "multiRepo": {
+      "title": "Несколько репозиториев",
+      "content": "Добавляйте несколько репозиториев в одну рабочую область. Ссылайтесь на код одного из другого или вносите изменения сразу в несколько репозиториев."
+    },
+    "sessions": {
+      "title": "Несколько сессий",
+      "content": "Создавайте несколько сессий с агентами в одной рабочей области, в том числе с разными агентами. Это помогает обходить лимиты диалога или запускать ревью-агентов в отдельных потоках."
+    },
+    "preview": {
+      "title": "Превью изменений",
+      "content": "Смотрите результат работы во встроенном браузере без переключения контекста. Тестируйте на десктопе, мобильном и кастомных размерах."
+    },
+    "diffs": {
+      "title": "Диффы и комментарии",
+      "content": "Обновлённая панель диффов включает дерево изменённых файлов. Комментируйте прямо в диффах, чтобы дать обратную связь агенту, а также смотрите комментарии GitHub, если рабочая область связана с PR."
+    },
+    "classicUi": {
+      "title": "Вернуться к классическому UI",
+      "content": "Кликните иконку выхода слева в навбаре, чтобы вернуться к классической kanban-доске. Чтобы полностью отключить новый UI, измените «Enable Workspaces Beta» в разделе «Beta Features» настроек."
+    }
+  },
+  "logs": {
+    "searchLogs": "Поиск по логам",
+    "selectProcessToView": "Выберите процесс, чтобы увидеть логи"
+  },
+  "processes": {
+    "noProcesses": "Процессов нет",
+    "terminal": "Терминал"
+  },
+  "search": {
+    "matchCount": "{{current}} из {{total}}",
+    "noMatches": "Совпадений нет"
+  },
+  "contextUsage": {
+    "label": "Использование контекста",
+    "emptyTooltip": "Использование контекста появится после следующего ответа",
+    "tooltip": "Контекст: {{percentage}}% · {{used}} / {{total}} токенов",
+    "ariaLabel": "Использование контекста: {{percentage}}%"
+  },
+  "shortcuts": {
+    "title": "Горячие клавиши",
+    "inWorkspace": "(в рабочей области)",
+    "sequentialHint": "Последовательные шорткаты: нажмите первую клавишу, затем вторую в течение 500 мс.",
+    "configurableHint": "Настраивается в Settings → General → Message Input",
+    "groups": {
+      "quickActions": "Быстрые действия",
+      "navigation": "Навигация",
+      "modifiers": "Модификаторы",
+      "goTo": "Перейти (G ...)",
+      "workspace": "Рабочая область (W ...)",
+      "view": "Вид (V ...)",
+      "issues": "Задачи (I ...)",
+      "git": "Git (X ...)",
+      "yank": "Скопировать (Y ...)",
+      "toggle": "Переключить (T ...)",
+      "run": "Запустить (R ...)"
+    },
+    "actions": {
+      "showHelp": "Показать справку",
+      "closeCancel": "Закрыть/отменить",
+      "createNewTask": "Создать задачу",
+      "deleteSelected": "Удалить выбранное",
+      "focusSearch": "Фокус на поиск",
+      "moveDown": "Вниз",
+      "moveUp": "Вверх",
+      "moveLeft": "Влево",
+      "moveRight": "Вправо",
+      "openCommandBar": "Открыть командную панель",
+      "formatInlineCode": "Форматировать как код",
+      "sendMessage": "Отправить сообщение",
+      "settings": "Открыть настройки",
+      "new-workspace": "Создать рабочую область",
+      "duplicate-workspace": "Дублировать рабочую область",
+      "rename-workspace": "Переименовать рабочую область",
+      "pin-workspace": "Закрепить/открепить рабочую область",
+      "archive-workspace": "Архивировать рабочую область",
+      "delete-workspace": "Удалить рабочую область",
+      "toggle-changes-mode": "Панель изменений",
+      "toggle-logs-mode": "Панель логов",
+      "toggle-preview-mode": "Панель превью",
+      "toggle-left-sidebar": "Левая боковая панель",
+      "toggle-left-main-panel": "Панель чата",
+      "create-issue": "Создать задачу",
+      "change-issue-status": "Изменить статус",
+      "change-issue-priority": "Изменить приоритет",
+      "change-assignees": "Изменить исполнителей",
+      "make-sub-issue-of": "Сделать подзадачей",
+      "add-sub-issue": "Добавить подзадачу",
+      "remove-parent-issue": "Убрать родительскую задачу",
+      "link-workspace": "Привязать рабочую область",
+      "duplicate-issue": "Дублировать задачу",
+      "delete-issue": "Удалить задачу",
+      "git-create-pr": "Создать pull request",
+      "git-merge": "Смержить ветку",
+      "git-rebase": "Ребейзить ветку",
+      "git-push": "Запушить изменения",
+      "copy-path": "Копировать путь",
+      "copy-raw-logs": "Копировать сырые логи",
+      "toggle-dev-server": "Переключить dev-сервер",
+      "toggle-wrap-lines": "Перенос строк",
+      "run-setup-script": "Запустить setup-скрипт",
+      "run-cleanup-script": "Запустить cleanup-скрипт",
+      "run-archive-script": "Запустить archive-скрипт"
+    }
+  },
+  "typeahead": {
+    "tags": "Теги",
+    "files": "Файлы",
+    "commands": "Команды",
+    "chooseRepo": "Выберите репозиторий",
+    "selectedRepo": "Выбран репозиторий: {{repoName}}",
+    "missingRepo": "Выбранный репозиторий больше недоступен.",
+    "noTagsOrFiles": "Теги или файлы не найдены",
+    "createTag": "Создать новый тег",
+    "noCommands": "Команды для этого агента недоступны."
+  },
+  "kanban": {
+    "noVisibleStatuses": "Все статусы скрыты. Используйте настройки отображения или перейдите на другую вкладку.",
+    "noProjectFound": "Проект не найден",
+    "unassigned": "Не назначено",
+    "noTagsAvailable": "Тегов нет",
+    "createNewIssue": "Создать новую задачу",
+    "searchTags": "Поиск тегов...",
+    "selectColorFor": "Выбрать цвет для",
+    "createTag": "Создать",
+    "noPrCreated": "PR не создан",
+    "noCommentsYet": "Пока нет комментариев",
+    "createdBy": "Создал",
+    "comments": "Комментарии",
+    "enterCommentPlaceholder": "Введите комментарий здесь...",
+    "attachFile": "Прикрепить файл",
+    "attachFileHint": "Прикрепите файлы (до 20 МБ каждый)",
+    "dropFilesHere": "Перетащите файлы сюда",
+    "fileDropHint": "Любой тип файла до 20 МБ",
+    "unknownUser": "Неизвестный пользователь",
+    "deletedUser": "Удалённый пользователь",
+    "replyQuotePrefix": "написал:",
+    "moreActions": "Ещё действия",
+    "closePanel": "Закрыть панель",
+    "copyLink": "Копировать ссылку",
+    "issueTitlePlaceholder": "Заголовок задачи...",
+    "issueDescriptionPlaceholder": "Введите описание задачи...",
+    "createDraftWorkspaceImmediately": "Сразу создать черновик рабочей области",
+    "createDraftWorkspaceDescription": "После создания задачи откроется форма создания рабочей области с подставленными деталями задачи",
+    "createIssue": "Создать задачу",
+    "newIssue": "Новая задача",
+    "previewCodeBlock": "[Блок кода]",
+    "previewImage": "[Изображение]",
+    "previewImageWithName": "[Изображение: {{name}}]",
+    "previewFile": "[Файл]",
+    "previewFileWithName": "[Файл: {{name}}]",
+    "imageAttachmentNameFallback": "Вложение",
+    "removeImage": "Удалить изображение",
+    "maxFilesAtOnce": "Не больше {{count}} файлов за раз",
+    "fileExceedsLimit": "Файл {{filename}} превышает лимит 20 МБ",
+    "unknownError": "Неизвестная ошибка",
+    "failedToUploadFile": "Не удалось загрузить {{filename}}: {{message}}",
+    "downloadAttachment": "Скачать вложение",
+    "subIssues": "Подзадачи",
+    "noSubIssues": "Подзадач нет",
+    "markIndependentIssue": "Сделать независимой задачей",
+    "parentIssue": "Родитель",
+    "subIssueIndicator": "↳",
+    "viewTabs": {
+      "active": "Активные",
+      "all": "Все"
+    },
+    "loginRequired": {
+      "title": "Требуется вход",
+      "description": "Войдите, чтобы посмотреть этот проект.",
+      "action": "Войти"
+    },
+    "team": "Команда",
+    "personal": "Личное",
+    "searchPlaceholder": "Поиск задач...",
+    "filters": "Фильтры",
+    "clearFilters": "Сбросить фильтры",
+    "filtersDescription": "Настройте фильтры и сортировку для этого вида доски.",
+    "filterByTag": "Фильтр по тегу",
+    "filterByPriority": "Фильтр по приоритету",
+    "tags": "Теги",
+    "sortBy": "Сортировка",
+    "workspaceSidebar": {
+      "sortDialogTitle": "Сортировка рабочих областей",
+      "sortDialogDescription": "Выберите порядок рабочих областей в боковой панели.",
+      "sortByLabel": "Сортировать по",
+      "sortOrderLabel": "Порядок",
+      "sortUpdatedAt": "Времени обновления",
+      "sortCreatedAt": "Времени создания",
+      "filterDialogTitle": "Фильтр рабочих областей",
+      "filterDialogDescription": "Сузьте список по проекту и состоянию PR.",
+      "projectFilterLabel": "Проект",
+      "prFilterLabel": "PR",
+      "prFilterAll": "Все",
+      "prFilterHasPr": "Есть PR",
+      "prFilterNoPr": "Нет PR",
+      "noProject": "Без проекта",
+      "sortButtonTitle": "Сортировка рабочих областей",
+      "filterButtonTitle": "Фильтр рабочих областей"
+    },
+    "sortAscending": "По возрастанию",
+    "sortDescending": "По убыванию",
+    "assignee": "Исполнитель",
+    "self": "Я",
+    "priority": "Приоритет",
+    "subIssuesFilterLabel": "Подзадачи",
+    "workspacesFilterLabel": "Рабочие области",
+    "selectAssignees": "Выберите исполнителей...",
+    "relationships": "Связи",
+    "noRelationships": "Связей нет",
+    "openProjectsGuide": "Гайд по проектам",
+    "editProjectSettings": "Изменить настройки проекта",
+    "linkWorkspace": "Привязать рабочую область...",
+    "createNewWorkspace": "Создать рабочую область",
+    "workspaces": "Рабочие области",
+    "showingWorkspaces": "Показано {{count}} из {{total}}",
+    "changeColor": "Изменить цвет",
+    "editName": "Изменить имя",
+    "deleteStatus": "Удалить статус",
+    "cannotDeleteWithIssues": "Сначала переместите задачи",
+    "lastVisibleStatus": "Хотя бы один статус должен быть видим",
+    "showStatus": "Показать статус",
+    "hideStatus": "Скрыть статус",
+    "newStatus": "Новый статус",
+    "visibleColumns": "Видимые колонки",
+    "dragToRearrange": "Перетащите, чтобы переставить",
+    "addColumn": "Добавить колонку",
+    "projectsGuide": {
+      "intro": {
+        "title": "Добро пожаловать",
+        "content": "Добро пожаловать в Vibe Kanban. Используйте разделы помощи, чтобы разобраться, и создайте первую задачу. Этот диалог справки и обратная связь доступны из навбара."
+      },
+      "welcome": {
+        "title": "Проекты",
+        "content": "Страница проекта — место, где вы управляете задачами. Можно смотреть как kanban-доску или список, фильтровать по статусу, тегам, исполнителям и т.д."
+      },
+      "issues": {
+        "title": "Задачи",
+        "content": "Каждая задача — это фича или проблема для решения. У задачи есть статус, приоритет, исполнители, теги, связи, комментарии, подзадачи и многое другое."
+      },
+      "workspaces": {
+        "title": "Рабочие области",
+        "content": "Чтобы начать работу над задачей, создайте рабочую область. У одной задачи может быть несколько рабочих областей. Задачи описывают, что делать; рабочие области — где это делается."
+      },
+      "organizations": {
+        "title": "Пригласите команду",
+        "content": "Мы автоматически создали персональную организацию и стартовый проект, чтобы вы могли начать работу с Vibe Kanban. Не забудьте экспортировать облачные данные до выключения сервиса."
+      }
+    }
+  },
+  "createMode": {
+    "headings": {
+      "repoStep": "С какими репозиториями работаем?",
+      "chatStep": "Что нужно сделать?"
+    },
+    "repoPicker": {
+      "actions": {
+        "recent": "Недавние",
+        "browse": "Обзор",
+        "create": "Создать"
+      },
+      "setupHintTitle": "Setup-скрипты",
+      "setupHint": "Совет: настройте setup-скрипты для этого репозитория в Settings → Repositories",
+      "setupHintDismiss": "Скрыть",
+      "setupHintLink": "Настроить в Settings"
+    }
+  },
+  "modelSelector": {
+    "preset": "Пресет",
+    "custom": "Кастомный",
+    "permissions": "Права",
+    "permissionAuto": "Авто",
+    "permissionAsk": "Спрашивать",
+    "permissionPlan": "План",
+    "agent": "Агент",
+    "default": "По умолчанию",
+    "model": "Модель"
+  },
+  "crashScreen": {
+    "title": "Что-то пошло не так",
+    "description": "В приложении произошла непредвиденная ошибка.",
+    "reload": "Перезагрузить",
+    "showDetails": "Показать детали",
+    "hideDetails": "Скрыть детали"
+  },
+  "syncError": {
+    "networkErrors": "Сетевые ошибки",
+    "streamsAffected": "{{count}} поток затронут",
+    "streamsAffected_other": "Затронуто потоков: {{count}}",
+    "status": "(статус {{status}})",
+    "refreshPage": "Обновить страницу",
+    "remoteAuthUnavailable": "Удалённая аутентификация временно недоступна. Некоторые удалённые функции могут не работать, пока она не восстановится."
+  },
+  "appBar": {
+    "kanban": {
+      "tooltip": "Войдите, чтобы увидеть проекты",
+      "title": "Kanban-доски",
+      "description": "Войдите, чтобы организовать своих кодинг-агентов с помощью kanban-досок."
+    }
+  },
+  "askQuestion": {
+    "title": "Агент задаёт вопрос",
+    "selectMultiple": "выбрать несколько",
+    "confirmSelection": "Подтвердить выбор",
+    "submitting": "Отправка ответов...",
+    "answeredCount": "Дан ответ на {{count}} вопрос",
+    "answeredCount_other": "Дано ответов: {{count}}"
+  }
+}
