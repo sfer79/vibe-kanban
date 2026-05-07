@@ -760,7 +760,12 @@ impl GitService {
         let mut status_options = git2::StatusOptions::new();
         status_options
             .include_untracked(false) // Don't include untracked files
-            .include_ignored(false); // Don't include ignored files
+            .include_ignored(false) // Don't include ignored files
+            // Refresh stale stat info in the index, matching what CLI `git status` does.
+            // Without this, files whose mtime/size changed but content is identical (e.g.
+            // tools that re-touch files like Bruno's `.bru`) are reported as WT_MODIFIED,
+            // even though `git status --porcelain` is empty. See issue #3126.
+            .update_index(true);
 
         let statuses = repo.statuses(Some(&mut status_options))?;
 
